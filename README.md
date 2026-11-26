@@ -64,15 +64,6 @@ python3 triage.py <folder name>
 - A missing reference CSV: a message is printed and every file is treated as UNKNOWN
 - An invalid hash in the reference CSV: that row is skipped with a warning
 
-## Safety
-
-- The files in `samples/` are safe, synthetic teaching files supplied for the project
-- The tool only reads the bytes of each file to hash it and never runs or opens them as programs
-- Nothing is uploaded or sent anywhere; everything runs locally
-
-## Interpreting the results
-
-The tool marks each file as KNOWN or UNKNOWN. A KNOWN result means the file is identical to a file in the reference list, while an UNKNOWN result means the file isn’t identical to any file in the reference list, but this doesn’t mean that the file is malicious or safe. A KNOWN result is only as good as the reference list: here the list holds baseline files, but if it held known malware, a match would mean the file is malicious. A file is marked UNREADABLE if the tool could not open it, so it could not be checked and should be looked at separately.
 
 ## Example results
 
