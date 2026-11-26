@@ -1,6 +1,6 @@
 # triage.py
 # COMP H2702 Project - Scenario C: File Triage & Hash Analysis
-# Author: Eric Testa Farrelly B00120087
+# Author: Eric Testa Farrelly B001200087
 # Lists the files in a folder, records their details and
 # calculates a SHA-256 hash for each one.
 
